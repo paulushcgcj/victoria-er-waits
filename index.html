@@ -179,7 +179,7 @@
         <div class="wrap">
             <h1>Greater Victoria ER waits</h1>
             <div class="meta-row">
-                <p class="note" id="updated">Last updated 10:20 a.m. PT, December 6, 2026</p>
+                <p class="note" id="updated">Last updated 10:24 a.m. PT, December 6, 2026</p>
                 <p id="status">From Island Health</p>
             </div>
             <div class="tip-card">
@@ -196,14 +196,14 @@
                 <p class="city">Victoria</p>
                 <p class="wait" id="vgh">7 hours 45 minutes</p>
                 <p class="drive" id="vgh-drive"></p>
-                <p class="read" id="vgh-read">Read 10:20 a.m. PT, December 6, 2026</p>
+                <p class="read" id="vgh-read">Read 10:24 a.m. PT, December 6, 2026</p>
             </article>
             <article>
                 <h3>Royal Jubilee Hospital</h3>
                 <p class="city">Victoria</p>
                 <p class="wait" id="rjh">5 hours 45 minutes</p>
                 <p class="drive" id="rjh-drive"></p>
-                <p class="read" id="rjh-read">Read 10:20 a.m. PT, December 6, 2026</p>
+                <p class="read" id="rjh-read">Read 10:24 a.m. PT, December 6, 2026</p>
             </article>
             <article>
                 <h3>Saanich Peninsula Hospital</h3>
@@ -211,7 +211,7 @@
                 <p class="wait" id="sph">2 hours 45 minutes</p>
                 <p class="drive" id="sph-drive"></p>
                 <p class="hours">Open 7 a.m. to 10 p.m. only.</p>
-                <p class="read" id="sph-read">Read 10:20 a.m. PT, December 6, 2026</p>
+                <p class="read" id="sph-read">Read 10:24 a.m. PT, December 6, 2026</p>
             </article>
         </section>
 
@@ -295,10 +295,11 @@
             return (h ? Number(h[1]) : 0) * 60 + (m ? Number(m[1]) : 0);
         }
         function fmt(mins) {
+            const NB = "\u00A0";
             const h = Math.floor(mins / 60), m = mins % 60;
-            if (h && m) return h + " h " + m + " min";
-            if (h) return h + " h";
-            return m + " min";
+            if (h && m) return h + NB + "h " + m + NB + "min";
+            if (h) return h + NB + "h";
+            return m + NB + "min";
         }
         function addClinicDrive(lat, lon) {
             return Object.entries(CLINICS).map(([id, place]) => {
