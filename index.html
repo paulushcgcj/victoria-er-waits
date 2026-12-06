@@ -36,8 +36,8 @@
         a { color: var(--link); text-underline-offset: 3px; text-decoration-skip-ink: auto; }
         :focus-visible { outline: 2px solid var(--ring); outline-offset: 2px; }
 
-        header { padding: 24px 16px 8px; }
-        .wrap, main { max-width: 760px; margin-inline: auto; }
+        header { padding-block: 24px 8px; }
+        .wrap, main { max-width: 760px; margin-inline: auto; padding-inline: 16px; }
         h1 { margin: 0 0 4px; font-size: 1.375rem; font-weight: 700; line-height: 1.15; }
         .meta-row { display: flex; flex-wrap: wrap; gap: 0 8px; }
         .meta-row p { margin: 0; font-size: .875rem; line-height: 1.5; color: var(--muted); font-variant-numeric: tabular-nums; }
@@ -61,7 +61,7 @@
             text-decoration: underline;
         }
 
-        main { padding: 0 16px 32px; }
+        main { padding-block-end: 32px; }
         h2 {
             margin-block: 32px 0;
             padding-block-end: 8px;
